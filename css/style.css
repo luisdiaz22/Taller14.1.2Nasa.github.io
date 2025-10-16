@@ -1,0 +1,7 @@
+main {
+    min-height: calc(100vh - 160px);
+  }
+#contenedor{
+  background-color: rgb(248, 249, 250);
+  padding: 3%;
+}
